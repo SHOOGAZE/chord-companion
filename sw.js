@@ -1,5 +1,5 @@
 /* Chord Companion — offline cache. Pages: network first (updates arrive immediately), assets: cache first. */
-const V='cc-v2';
+const V='cc-v3';
 const SHELL=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('cc-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});

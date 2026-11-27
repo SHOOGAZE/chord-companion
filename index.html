@@ -376,7 +376,9 @@ html:not([lang=ru]):not([lang=en]) .langmenu .key{font-size:13px;padding-left:10
 
 /* ===== Chord Companion ===== */
 /* header: same sizes as the family */
-.wm .nm{height:22px!important;width:auto}
+.wm .nm{height:22px;width:auto}
+@media (max-width:389px){.wm .nm{height:20px}}
+@media (max-width:359px){.wm .nm{height:18px}}
 #midiBtn{position:relative}
 #midiBtn i{position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:var(--lamp-off)}
 #midiBtn.on i{background:var(--lamp);box-shadow:0 0 7px var(--lamp)}
@@ -384,7 +386,9 @@ html:not([lang=ru]):not([lang=en]) .langmenu .key{font-size:13px;padding-left:10
 #savBd[hidden]{display:none}
 .sv-t b{text-transform:none}
 @media (max-width:719px){#sndBtn span{display:none}#sndBtn{width:36px;padding:0}}
-@media (max-width:389px){.stick .tools{gap:4px}.stick .tools .ib{width:32px;min-width:32px}.stick .mark svg{width:36px;height:auto}.stick .brand{gap:7px}.wm .nm{height:20px!important}}
+@media (max-width:389px){.stick .tools{gap:4px}.stick .tools .ib{width:32px;min-width:32px}}
+@media (min-width:390px) and (max-width:399px){.stick .tools{gap:5px}}
+@media (max-width:359px){.stick .mark svg{width:36px;height:auto}.stick .brand{gap:5px}}
 @media (max-width:339px){.wm{display:none}}
 /* header window: what you are playing right now, in the family's 50px */
 .live{flex:1;min-width:0;height:50px;border:0;padding:5px 8px 5px;display:flex;flex-direction:column;justify-content:space-between;gap:3px;text-align:left;cursor:pointer;background:var(--screen);color:var(--screen-ink);border-radius:3px;position:relative;isolation:isolate;overflow:hidden;
