@@ -6,6 +6,8 @@
 
 A single-file web app that teaches chords and harmony next to your own synth: it shows which keys to press and with which fingers, explains why, and checks what you play. In the Companion look: Braun-notebook monochrome, one orange lamp, IBM Plex type, dot-matrix logo.
 
+<!-- Demo: in the GitHub editor, drag extras/demo.mp4 here; it is uploaded and plays inline. -->
+
 ## Features
 
 - **Learn**: 23 lessons with 145 tasks, from the keyboard and intervals through scales, chords, inversions and voice leading to the basics of synthesis
